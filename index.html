@@ -5,143 +5,217 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description"
         content="Abhipsha Bhatta’s digital résumé and software quality assurance portfolio.">
-  <title>Abhipsha Bhatta | Digital Résumé</title>
+  <title>Abhipsha Bhatta | QA Portfolio</title>
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
-  <header class="hero">
-    <div class="wrap">
-      <nav aria-label="Page sections">
-        <a href="#projects">Projects</a>
-        <a href="#skills">Skills</a>
-        <a href="#education">Education</a>
-        <a href="#experience">Experience</a>
-        <a href="#languages">Languages</a>
-        <a href="#contact">Contact</a>
-      </nav>
 
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <nav class="site-nav" aria-label="Main navigation">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#about">Abhipsha Bhatta</a>
+
+      <ul class="nav-links">
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#languages">Languages</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="https://github.com/abhipshabhatta">GitHub</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header id="about" class="hero">
+    <div class="wrap hero-content">
+      <p class="role">Computer Science Student at EPITA</p>
       <h1>Abhipsha Bhatta</h1>
+
       <p class="intro">
-        I’m a final-year Computer Science student at EPITA seeking a six-month
-        internship in software quality assurance. My projects include designing
-        manual test cases, reproducing and documenting bugs, and automating
-        browser tests with Python, pytest and Playwright.
+        I’m a final-year Computer Science student seeking a six-month internship
+        in software quality assurance. My projects include designing and running
+        manual tests, reproducing and documenting bugs, and automating browser
+        and database checks with Python, Playwright and SQL.
       </p>
-      <p>Vitry-sur-Seine, France</p>
-      <a class="button" href="#projects">View QA projects</a>
+
+      <p class="location">Vitry-sur-Seine, France</p>
+
+      <div class="actions">
+        <a class="button" href="#projects">View my projects</a>
+        <a class="button button-outline" href="#contact">Contact me</a>
+      </div>
     </div>
   </header>
 
-  <main class="wrap">
-    <section id="projects">
-      <h2>Projects</h2>
+  <main id="main-content" class="wrap">
+    <section id="projects" aria-labelledby="projects-heading">
+      <h2 id="projects-heading">Projects</h2>
 
-      <div class="grid">
-        <article class="card">
-          <h3>QA Automation, SQL &amp; AI Lab</h3>
-          <p>Personal project · Ongoing</p>
+      <div class="project-grid">
+        <a class="project-card"
+           href="https://github.com/abhipshabhatta/qa-automation-sql-ai-lab"
+           aria-labelledby="automation-title">
+          <h3 id="automation-title">QA Automation, SQL &amp; AI Lab</h3>
+          <p class="project-status">Personal project · Ongoing</p>
           <p class="tools">Python · Playwright · pytest · SQL · SQLite · GitHub Actions · Ollama</p>
-          <ul>
-            <li>Automated homepage and order-creation tests for OrderSprout.
-                Used SQL to verify that order details were saved correctly in SQLite.</li>
-            <li>Set up automated test runs in GitHub Actions, generated HTML
-                reports and explored AI-assisted payment test design using Ollama.</li>
-          </ul>
-          <a href="https://github.com/abhipshabhatta/qa-automation-sql-ai-lab">
-            View the automation lab
-          </a>
-        </article>
 
-        <article class="card">
-          <h3>SauceDemo — Manual QA Testing</h3>
-          <p>Personal project · Ongoing</p>
+          <ul>
+            <li>
+              Automated homepage and order-creation tests for OrderSprout.
+              Used SQL to verify that order details were saved correctly in SQLite.
+            </li>
+            <li>
+              Set up test runs in GitHub Actions, generated HTML reports and
+              explored AI-assisted payment test design using Ollama.
+            </li>
+          </ul>
+
+          <span class="project-link">View the automation lab on GitHub</span>
+        </a>
+
+        <a class="project-card"
+           href="https://github.com/abhipshabhatta/saucedemo-qa-work"
+           aria-labelledby="saucedemo-title">
+          <h3 id="saucedemo-title">SauceDemo — Manual QA Testing</h3>
+          <p class="project-status">Personal project · Ongoing</p>
           <p class="tools">Functional testing · Google Sheets · Git/GitHub</p>
-          <ul>
-            <li>Designed and ran manual tests for login, cart and checkout,
-                recording expected and actual results in Google Sheets.</li>
-            <li>Reproduced a missing order confirmation in Chrome Incognito
-                and documented the steps and screenshot evidence.</li>
-          </ul>
-          <a href="https://github.com/abhipshabhatta/saucedemo-qa-work">
-            View the manual QA portfolio
-          </a>
-        </article>
 
-        <article class="card">
-          <h3>OrderSprout — Order Management Application</h3>
-          <p>Personal project</p>
-          <p class="tools">Python · Flask · SQLite · HTML/CSS · pytest · Git/GitHub</p>
           <ul>
-            <li>Developed a local application to manage customer orders, delivery
-                dates, payments and order status, with dashboard summaries and input validation.</li>
-            <li>Added 19 automated tests covering order workflows, validation
-                and data persistence. Documented setup and manual verification.</li>
+            <li>
+              Designed and ran manual tests for login, cart and checkout,
+              recording expected and actual results in Google Sheets.
+            </li>
+            <li>
+              Reproduced a missing order confirmation in Chrome Incognito
+              and documented the steps and screenshot evidence.
+            </li>
           </ul>
-          <a href="https://github.com/abhipshabhatta/OrderSprout">
-            View the OrderSprout repository
-          </a>
-        </article>
+
+          <span class="project-link">View the manual QA portfolio on GitHub</span>
+        </a>
+
+        <a class="project-card"
+           href="https://github.com/abhipshabhatta/OrderSprout"
+           aria-labelledby="ordersprout-title">
+          <h3 id="ordersprout-title">OrderSprout — Order Management Application</h3>
+          <p class="project-status">Personal project</p>
+          <p class="tools">Python · Flask · SQLite · HTML/CSS · pytest · Git/GitHub</p>
+
+          <ul>
+            <li>
+              Developed a local application to manage customer orders, delivery
+              dates, payments and order status, with dashboard summaries and
+              input validation.
+            </li>
+            <li>
+              Added 19 automated tests covering order workflows, validation
+              and data persistence. Documented setup and manual verification.
+            </li>
+          </ul>
+
+          <span class="project-link">View OrderSprout on GitHub</span>
+        </a>
       </div>
     </section>
 
-    <section id="skills">
-      <h2>Technical Skills</h2>
-      <dl>
-        <dt>Software testing</dt>
-        <dd>Functional testing, test case design, bug reporting, Playwright,
-            pytest, GitHub Actions and HTML test reports.</dd>
+    <section id="skills" aria-labelledby="skills-heading">
+      <h2 id="skills-heading">Technical Skills</h2>
 
-        <dt>Development &amp; collaboration</dt>
-        <dd>Python, Flask, REST APIs, JavaScript, Node.js, Git/GitHub, GitLab,
-            pytest, Docker basics, Agile methods and technical documentation.</dd>
+      <dl class="skills-grid">
+        <div>
+          <dt>Software testing</dt>
+          <dd>
+            Functional testing, test case design, bug reporting, Playwright,
+            pytest, GitHub Actions and HTML test reports.
+          </dd>
+        </div>
 
-        <dt>Databases &amp; reporting</dt>
-        <dd>SQL, PostgreSQL, SQLite, data mapping and data quality checks.</dd>
+        <div>
+          <dt>Development &amp; collaboration</dt>
+          <dd>
+            Python, Flask, REST APIs, JavaScript, Node.js, Git/GitHub, GitLab,
+            pytest, Docker basics, Agile methods and technical documentation.
+          </dd>
+        </div>
 
-        <dt>Systems and troubleshooting</dt>
-        <dd>Linux command line, SSH, permissions, processes and logs.
+        <div>
+          <dt>Databases &amp; reporting</dt>
+          <dd>SQL, PostgreSQL, SQLite, data mapping and data quality checks.</dd>
+        </div>
+
+        <div>
+          <dt>Systems &amp; troubleshooting</dt>
+          <dd>
+            Linux command line, SSH, permissions, processes and logs.
             TCP/IP, DNS, DHCP and HTTP/HTTPS fundamentals.
-            Basic connectivity checks using ping and traceroute.</dd>
+            Basic connectivity checks using ping and traceroute.
+          </dd>
+        </div>
       </dl>
     </section>
 
-    <section id="education">
-      <h2>Education</h2>
+    <section id="education" aria-labelledby="education-heading">
+      <h2 id="education-heading">Education</h2>
       <h3>EPITA — Bachelor of Computer Science</h3>
-      <p>Paris, France · September 2022–Present</p>
-      <p>Coursework includes databases, software engineering, web systems,
-         data structures, Linux, networking and Agile delivery.</p>
-    </section>
-
-    <section id="experience">
-      <h2>Professional Experience</h2>
-      <h3>Mathematics Teacher</h3>
-      <p>January 2018 – March 2021</p>
-      <p>Primary and middle school students</p>
-      <ul>
-        <li>Prepared lessons and explained quantitative concepts clearly,
-            adapting communication to different learning levels.</li>
-        <li>Monitored progress and supported students through structured problem-solving.</li>
-      </ul>
-    </section>
-
-    <section id="languages">
-      <h2>Languages</h2>
-      <ul>
-        <li>English — C1 (fluent)</li>
-        <li>French — B1 (Improving)</li>
-        <li>Nepali — Native</li>
-      </ul>
-    </section>
-
-    <section id="contact">
-      <h2>Contact</h2>
+      <p class="detail">Paris, France · September 2022–Present</p>
       <p>
-        <a href="mailto:bhattaabhipsha@gmail.com">Email</a> ·
-        <a href="https://www.linkedin.com/in/abhipsha-bhatta-9a6279224/">LinkedIn</a> ·
-        <a href="https://github.com/abhipshabhatta">GitHub</a>
+        Coursework includes databases, software engineering, web systems,
+        data structures, Linux, networking and Agile delivery.
       </p>
     </section>
+
+    <section id="experience" aria-labelledby="experience-heading">
+      <h2 id="experience-heading">Professional Experience</h2>
+      <h3>Mathematics Teacher</h3>
+      <p class="detail">January 2018 – March 2021</p>
+      <p>Primary and middle school students</p>
+
+      <ul>
+        <li>
+          Prepared lessons and explained quantitative concepts clearly,
+          adapting communication to different learning levels.
+        </li>
+        <li>
+          Monitored progress and supported students through structured problem-solving.
+        </li>
+      </ul>
+    </section>
+
+    <section id="languages" aria-labelledby="languages-heading">
+      <h2 id="languages-heading">Languages</h2>
+
+      <ul class="language-list">
+        <li><strong>English</strong> — C1 (fluent)</li>
+        <li><strong>French</strong> — B1 (Improving)</li>
+        <li><strong>Nepali</strong> — Native</li>
+      </ul>
+    </section>
+
+    <section id="contact" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Contact</h2>
+
+      <div class="actions">
+        <a class="button" href="mailto:bhattaabhipsha@gmail.com">Email me</a>
+
+        <a class="button button-outline"
+           href="https://www.linkedin.com/in/abhipsha-bhatta-9a6279224/">
+          LinkedIn
+        </a>
+
+        <button id="print-cv" class="button button-outline" type="button" hidden>
+          Print or save CV as PDF
+        </button>
+      </div>
+    </section>
   </main>
+
+  <script>
+    const printButton = document.getElementById("print-cv");
+
+    printButton.addEventListener("click", () => window.print());
+    printButton.hidden = false;
+  </script>
 </body>
 </html>
