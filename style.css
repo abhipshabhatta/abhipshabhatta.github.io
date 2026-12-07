@@ -354,3 +354,81 @@ dd {
     text-decoration: underline;
   }
 }
+
+.profile-summary {
+  max-width: 46rem;
+  margin: 1.8rem auto 1.4rem;
+  padding: 1.25rem clamp(1rem, 4vw, 2.5rem);
+  border: 1px solid var(--border);
+  border-radius: .75rem;
+  background: var(--surface);
+}
+
+.profile-summary .intro { margin-top: 0; }
+.profile-summary .location { margin-bottom: 0; }
+
+section > h2 { text-align: center; }
+
+.project-grid {
+  max-width: 58rem;
+  margin-inline: auto;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.skills-grid {
+  max-width: 58rem;
+  margin-inline: auto;
+  align-items: start;
+  gap: .85rem;
+}
+
+.skills-grid details {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: .7rem;
+}
+
+.skills-grid summary {
+  padding: .8rem 1rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.skills-grid summary::marker { color: var(--accent); }
+.skills-grid summary:hover { color: var(--accent); }
+.skills-grid details p { margin: 0; padding: 0 1rem 1rem; color: var(--muted); }
+
+.contact-form {
+  display: grid;
+  max-width: 34rem;
+  margin: 2rem auto 1rem;
+  text-align: left;
+}
+
+.contact-form h3 { margin-bottom: 1.25rem; text-align: center; }
+
+.contact-form input:not([type="hidden"]),
+.contact-form textarea {
+  width: 100%;
+  margin: .25rem 0 1rem;
+  padding: .65rem .75rem;
+  border: 1px solid var(--border);
+  border-radius: .4rem;
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+}
+
+.contact-form textarea { resize: vertical; }
+.contact-form button { justify-self: center; }
+.form-note { margin: 0 0 1rem; color: var(--muted); font-size: .9rem; }
+.contact-links { margin-top: 1.5rem; }
+
+@media (max-width: 42rem) {
+  .project-grid, .skills-grid { grid-template-columns: 1fr; }
+}
+
+@media print {
+  .project-grid, .skills-grid { grid-template-columns: 1fr; }
+  .contact-form { display: none; }
+}

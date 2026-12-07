@@ -33,6 +33,7 @@
       <p class="role">Computer Science Student at EPITA</p>
       <h1>Abhipsha Bhatta</h1>
 
+      <div class="profile-summary">
       <p class="intro">
         I’m a final-year Computer Science student seeking a six-month internship
         in software quality assurance. My projects include designing and running
@@ -41,6 +42,7 @@
       </p>
 
       <p class="location">Vitry-sur-Seine, France</p>
+      </div>
 
       <div class="actions">
         <a class="button" href="#projects">View my projects</a>
@@ -123,37 +125,27 @@
     <section id="skills" aria-labelledby="skills-heading">
       <h2 id="skills-heading">Technical Skills</h2>
 
-      <dl class="skills-grid">
-        <div>
-          <dt>Software testing</dt>
-          <dd>
-            Functional testing, test case design, bug reporting, Playwright,
-            pytest, GitHub Actions and HTML test reports.
-          </dd>
-        </div>
+      <div class="skills-grid">
+        <details>
+          <summary>Testing &amp; automation</summary>
+          <p>Functional testing, test case design, bug reporting, Playwright, pytest, GitHub Actions and HTML test reports.</p>
+        </details>
 
-        <div>
-          <dt>Development &amp; collaboration</dt>
-          <dd>
-            Python, Flask, REST APIs, JavaScript, Node.js, Git/GitHub, GitLab,
-            pytest, Docker basics, Agile methods and technical documentation.
-          </dd>
-        </div>
+        <details>
+          <summary>Development &amp; collaboration</summary>
+          <p>Python, Flask, REST APIs, JavaScript, Node.js, Git/GitHub, GitLab, pytest, Docker basics, Agile methods and technical documentation.</p>
+        </details>
 
-        <div>
-          <dt>Databases &amp; reporting</dt>
-          <dd>SQL, PostgreSQL, SQLite, data mapping and data quality checks.</dd>
-        </div>
+        <details>
+          <summary>Databases &amp; reporting</summary>
+          <p>SQL, PostgreSQL, SQLite, data mapping and data quality checks.</p>
+        </details>
 
-        <div>
-          <dt>Systems &amp; troubleshooting</dt>
-          <dd>
-            Linux command line, SSH, permissions, processes and logs.
-            TCP/IP, DNS, DHCP and HTTP/HTTPS fundamentals.
-            Basic connectivity checks using ping and traceroute.
-          </dd>
-        </div>
-      </dl>
+        <details>
+          <summary>Systems &amp; troubleshooting</summary>
+          <p>Linux command line, SSH, permissions, processes and logs. TCP/IP, DNS, DHCP and HTTP/HTTPS fundamentals. Basic connectivity checks using ping and traceroute.</p>
+        </details>
+      </div>
     </section>
 
     <section id="education" aria-labelledby="education-heading">
@@ -194,28 +186,34 @@
     </section>
 
     <section id="contact" aria-labelledby="contact-heading">
-      <h2 id="contact-heading">Contact</h2>
+      <h2 id="contact-heading">Contact me</h2>
+      <a class="button" href="Abhipsha_Bhatta_Resume.pdf" target="_blank" rel="noopener">
+        Get my resume (PDF)
+      </a>
 
-      <div class="actions">
-        <a class="button" href="mailto:bhattaabhipsha@gmail.com">Email me</a>
+      <form class="contact-form" action="https://formsubmit.co/bhattaabhipsha@gmail.com" method="post">
+        <h3>Send me a message</h3>
+        <input type="hidden" name="_subject" value="New message from your QA portfolio">
 
-        <a class="button button-outline"
-           href="https://www.linkedin.com/in/abhipsha-bhatta-9a6279224/">
-          LinkedIn
-        </a>
+        <label for="contact-name">Your name</label>
+        <input id="contact-name" name="name" autocomplete="name" maxlength="120" required>
 
-        <button id="print-cv" class="button button-outline" type="button" hidden>
-          Print or save CV as PDF
-        </button>
-      </div>
+        <label for="contact-email">Your email</label>
+        <input id="contact-email" name="email" type="email" autocomplete="email" maxlength="254" required>
+
+        <label for="contact-message">Your message</label>
+        <textarea id="contact-message" name="message" rows="5" maxlength="5000" required></textarea>
+
+        <p class="form-note">Messages are delivered through FormSubmit.</p>
+        <button class="button" type="submit">Send message</button>
+      </form>
+
+      <p class="contact-links">
+        <a href="mailto:bhattaabhipsha@gmail.com">Email</a> ·
+        <a href="https://www.linkedin.com/in/abhipsha-bhatta-9a6279224/">LinkedIn</a>
+      </p>
     </section>
   </main>
 
-  <script>
-    const printButton = document.getElementById("print-cv");
-
-    printButton.addEventListener("click", () => window.print());
-    printButton.hidden = false;
-  </script>
 </body>
 </html>
